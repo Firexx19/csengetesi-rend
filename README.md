@@ -1,1 +1,1 @@
-Netlify link: 
+Netlify link: https://csengetesirend.netlify.app
